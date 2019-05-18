@@ -1,9 +1,6 @@
-## FluentMetadata 
-
 FluentMentadata is a Fluent API for defining metadata for Open RIA Services entities
 
-With permission of Nikhil Kothari, I've added the source code of Nikhil's Fluent API for defining Open Ria Services Metadata to RIA Services Contrib. I've made a couple of changes. Most noticeable is the ability to attach a MetadataClass to your domain service using the FluentMetadata attribute. This class mimics the OnModelCreating method in EntityFramework DbContext and allows you to instantiate your Metadata classes. The original version is available [here](http://www.nikhilk.net/RIA-Services-Fluent-Metadata-API.aspx).
-The version for WCF Ria Services can be found in https://github.com/OpenRIAServices/riaservicescontrib
+With permission of Nikhil Kothari, I've added the source code of Nikhil's Fluent API for defining Open Ria Services Metadata to RIA Services Contrib. I've made a couple of changes. Most noticeable is the ability to attach a MetadataClass to your domain service using the FluentMetadata attribute. This class mimics the OnModelCreating method in EntityFramework DbContext and allows you to instantiate your Metadata classes. 
 
 The main advantage of this package is that it allows you to separate your datamodel and metadata in separate projects/assemblies. This is not possible with the standard RIA services approach of buddy classes. These have to be defined in the same project as your datamodel. The drawbacks of this are a pollution of your datamodel and (most importantly) that your datamodel project becomes dependent on RIA services-specific assemblies. With the FluentMetadata package you can define metadata in any assembly you like.
 
@@ -69,3 +66,9 @@ public class FluentMetadataTestDomainService : DomainService
 {
 }
 ```
+
+
+## Previous versions
+* The version for WCF Ria Services can be found in [riaservicescontrib
+](https://github.com/OpenRIAServices/riaservicescontrib)
+* The original version is available [here](http://www.nikhilk.net/RIA-Services-Fluent-Metadata-API.aspx).
