@@ -1,7 +1,5 @@
 ## FluentMetadata 
 
-FluentMentadata is a Fluent API for defining metadata for Open RIA Services entities
-
 With permission of Nikhil Kothari, I've added the source code of Nikhil's Fluent API for defining Open Ria Services Metadata to RIA Services Contrib. I've made a couple of changes. Most noticeable is the ability to attach a MetadataClass to your domain service using the FluentMetadata attribute. This class mimics the OnModelCreating method in EntityFramework DbContext and allows you to instantiate your Metadata classes. The original version is available [here](http://www.nikhilk.net/RIA-Services-Fluent-Metadata-API.aspx).
 The version for WCF Ria Services can be found in https://github.com/OpenRIAServices/riaservicescontrib
 
